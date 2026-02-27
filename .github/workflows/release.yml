@@ -91,7 +91,7 @@ jobs:
           tar czf lumine-${{ github.ref_name }}-${{ matrix.target }}.tar.gz -C release .
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.target }}
           path: lumine-${{ github.ref_name }}-${{ matrix.target }}.tar.gz

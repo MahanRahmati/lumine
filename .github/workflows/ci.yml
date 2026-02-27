@@ -96,7 +96,7 @@ jobs:
           tar czf lumine-${{ matrix.target }}.tar.gz -C release .
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.target }}
           path: lumine-${{ matrix.target }}.tar.gz
